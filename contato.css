@@ -1,0 +1,97 @@
+/* Reset e base já vem do styles.css */
+body { background:#060606; color:#fff; }
+
+.header-sac {
+  text-align:center;
+  margin-top:20px;
+}
+
+.header-sac h1 { font-size:2rem; }
+.header-sac .sub { color:#aaa; margin-top:6px; }
+
+.voltar {
+  display:inline-block;
+  margin-top:20px;
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.2);
+}
+
+.faq-section {
+  margin-top:40px;
+}
+
+.faq-section h2 {
+  margin-bottom:20px;
+  font-size:1.6rem;
+}
+
+.faq {
+  background:#0f0f10;
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:12px;
+  border:1px solid rgba(255,255,255,0.06);
+}
+
+.faq-question {
+  width:100%;
+  text-align:left;
+  padding:16px;
+  font-size:1rem;
+  background:none;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+}
+
+.faq-answer {
+  display:none;
+  padding:16px;
+  border-top:1px solid rgba(255,255,255,0.06);
+  color:#ccc;
+}
+
+.form-section {
+  margin-top:50px;
+}
+
+.form-section h2 {
+  font-size:1.6rem;
+}
+
+.form-section .sub {
+  color:#aaa;
+  margin-top:6px;
+}
+
+.form {
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.form input,
+.form textarea {
+  background:#0f0f10;
+  border:1px solid rgba(255,255,255,0.1);
+  padding:12px;
+  border-radius:8px;
+  color:#fff;
+}
+
+.form textarea {
+  height:130px;
+  resize:none;
+}
+
+.form button {
+  align-self:flex-start;
+  background:var(--accent);
+  padding:10px 16px;
+  border-radius:8px;
+  font-weight:700;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+}
